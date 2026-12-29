@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://red30000.github.io/grela-journal/sitemap.xml
